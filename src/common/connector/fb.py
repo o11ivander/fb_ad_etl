@@ -73,9 +73,12 @@ class FBAdsConnector:
             date_now = get_date_str(timestamp=timestamp_min)
             params["ad_delivery_date_min"] = date_now
 
+        params_clean = params.copy()
+        params_clean.pop("access_token", None)
+
         logger.info(
             "[{component}] - Params for getting: {params}",
-            params=params,
+            params=params_clean,
             component=self.COMPONENT_NAME,
         )
 

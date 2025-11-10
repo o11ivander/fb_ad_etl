@@ -156,7 +156,7 @@ class CalculatorFbAdScore:
             return 1
         return 0
 
-    def get_best(self, cnt_top: int = 10) -> pd.NDFrame:
+    def get_best(self, cnt_top: int = 10) -> pd.DataFrame:
         logger.info(
             "[{component}] - Getting best Fb Ads [{cnt_top}]",
             component=self.COMPONENT,
